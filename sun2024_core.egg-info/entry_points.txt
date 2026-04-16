@@ -1,0 +1,2 @@
+[console_scripts]
+sun2024-core = sun2024_core.cli:main

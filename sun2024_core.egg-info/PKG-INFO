@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: sun2024-core
+Version: 0.1.0
+Summary: 名义结晶模型 + 无滤波 NMPC 闭环（无 MOO/滤波/植物漂移）
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.23
+Requires-Dist: scipy>=1.10
+Requires-Dist: matplotlib>=3.7
